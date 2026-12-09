@@ -1,8 +1,8 @@
 # SOL Tomorrow: The Sharpest One-Line Call
 
-[![make.fun competition](https://make.fun/api/competitions/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/competition.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
-[![make.fun rank](https://make.fun/api/competitions/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/rank.svg?repo=briskstork49/sol-tomorrow-one-line-call)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
-[![make.fun reward](https://make.fun/api/competitions/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/reward.svg?repo=briskstork49/sol-tomorrow-one-line-call)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![make.fun · u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![rank](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/briskstork49/sol-tomorrow-one-line-call/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![reward](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/briskstork49/sol-tomorrow-one-line-call/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 
 One sentence, one exact SOL/USD call for tomorrow, one catalyst.
 
